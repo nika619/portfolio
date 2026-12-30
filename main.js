@@ -275,17 +275,17 @@ const PROJECTS = {
     desc: 'Winner at LovHack Season 2. Autonomous 5-round AI voice debate arena with sub-second turnaround latency, conversational collision detection, and automated argument judging.',
     tags: ['Gemini Flash', 'Web Speech API', 'WebSocket', 'React', 'Winner LovHack S2'], links: [['Live Arena ↗', 'https://parity-rosy.vercel.app'], ['GitHub ↗', GH]] },
   'career-pathfinder': { chrome: 'career-pathfinder.ai', kick: '02 / 04 · TOP 25 · AMPLIFIED S1 ROUND 2', title: 'Career PathFinder — Autonomous Multi-Agent Guidance Engine', img: 'images/career.webp',
-    desc: 'Top 25 team (Round 2) in HCLTech AMPlified Season 1. Multi-agent syllabus gap engine matching 300D vector cosine similarity against 900+ O*NET occupational codes. 54/54 tests pass.',
+    desc: 'Top 25 team (Round 2) in HCLTech AMPlified Season 1. Learning-path engine built on a 53-skill prerequisite graph, a short adaptive quiz, and embedding similarity that matches 105 courses to skills. 54/54 tests pass.',
     tags: ['Python', 'Vector Cosine Similarity', 'Multi-Agent DAG', 'FastAPI', '54/54 Tests Pass'], links: [['GitHub Repository ↗', GH + '/Career-pathfinder-nika619'], ['AMPlified Finals ↗', 'https://www.hackerearth.com/challenges/hackathon/amplified-season-1/']] },
   'eco-ops': { chrome: 'eco-ops.cloudrun.app', kick: '03 / 04 · GITLAB AI HACKATHON · GCP RUN', title: 'ECO-OPS — Intelligent CI Compute Optimizer', img: 'images/ecoops.webp',
     desc: "Built for GitLab AI Hackathon on Google Cloud Run. AST dependency subtree analysis & Tarjan's Strongly Connected Components DAG cycle pruning, eliminating ~1,680 minutes/month of wasteful runner compute.",
     tags: ['Google Cloud Run', 'GitLab CI API', 'Python AST', 'Tarjan SCC', 'FastAPI', 'Docker'], links: [['GitHub Repository ↗', GH + '/ecoops']] },
-  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 04 · PRODUCTION VERIFIED · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Merkle Chain', img: 'images/backstop.webp',
-    desc: 'Deterministic AI revenue recovery engine enforcing RBI 72h cooldown and TRAI windowing via client-side SHA-256 Merkle chain. 82/82 passing test suites.',
-    tags: ['FastAPI', 'React 19', 'Web Crypto API', 'SHA-256 Merkle Chain', '82/82 Tests Pass'], links: [['GitHub Repository ↗', GH + '/BackStop-']] },
+  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 04 · PRODUCTION VERIFIED · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Hash Chain', img: 'images/backstop.webp',
+    desc: 'AI payment-recovery engine that checks every action against 15 policy rules, including RBI e-mandate and TRAI contact-hour rules, and records it in a tamper-evident SHA-256 hash chain. Tested on simulated payments. 82/82 passing test suites.',
+    tags: ['FastAPI', 'React 19', 'SHA-256 Hash Chain', '82/82 Tests Pass'], links: [['GitHub Repository ↗', GH + '/BackStop-']] },
 };
 const LEGAL = {
-  privacy: ['Privacy Policy', `<h4>1. Data &amp; Telemetry Notice</h4><p>This personal portfolio of Mayank Tiwari collects zero tracking cookies, third-party analytics pixels, or personal identifiers. Any user interactions (such as theme switching) are persisted strictly within your browser's local sandbox storage (localStorage).</p><h4>2. Direct Contact Inquiries</h4><p>When you submit an inquiry through the message form, your name, email address, message and IP address are sent through Web3Forms (web3forms.com), a third-party form-to-email relay, only so they reach Mayank's inbox. This site itself stores nothing.</p><h4>3. Verified Open-Source Standards</h4><p>All client-side cryptographic hashing (such as SHA-256 Merkle simulations) runs strictly within the client browser via the standard Web Cryptography API without backend recording.</p>`],
+  privacy: ['Privacy Policy', `<h4>1. Data &amp; Telemetry Notice</h4><p>This personal portfolio of Mayank Tiwari collects zero tracking cookies, third-party analytics pixels, or personal identifiers. Any user interactions (such as theme switching) are persisted strictly within your browser's local sandbox storage (localStorage).</p><h4>2. Direct Contact Inquiries</h4><p>When you submit an inquiry through the message form, your name, email address, message and IP address are sent through Web3Forms (web3forms.com), a third-party form-to-email relay, only so they reach Mayank's inbox. This site itself stores nothing.</p>`],
   terms: ['Terms of Service', `<h4>1. Intellectual Property &amp; Open Source</h4><p>The system architectures, whitepapers, and software implementations showcased across this portfolio represent original engineering works by Mayank Tiwari, protected under relevant open-source licenses (MIT/Apache 2.0 where indicated on individual GitHub repositories).</p><h4>2. Accuracy of Architectural Claims</h4><p>All benchmarks, test coverage metrics (e.g. BackStop 82/82 suites, Career PathFinder 54/54 suites, and the AMPlified Season 1 Top 25 placement) are grounded in production repositories and verified hackathon submissions.</p><h4>3. Non-Commercial Portfolio Showcase</h4><p>This site serves as a live technological demonstration and engineering portfolio for AI engineering and cloud architecture opportunities.</p>`],
 };
 const THEMES = { ember: '#fc5b2e', violet: '#8b5cf6', gold: '#e5b045', emerald: '#19c98a' };
@@ -465,11 +465,11 @@ function skills(gl) {
   const grid = $('#skillsGrid'), cards = $$('.skill', grid), btns = $$('#filters button'), ink = $('.filters-ink'), term = $('#termText'), ghost = $('#skillsGhost');
   const titles = new Map(cards.map(c => [c, $('h3', c).textContent]));
   const LINES = {
-    all: 'inspect --discipline "ALL" // 82/82 suites passing · Merkle SHA-256 · 300D vector cosine · GCP Cloud Run',
+    all: 'inspect --discipline "ALL" // 82/82 suites passing · SHA-256 hash chain · vector cosine · GCP Cloud Run',
     frontend: 'inspect --discipline "FRONTEND & 3D" // React 19 · Vite 8 · Three.js TSL shaders · Web Speech · 60/120fps',
-    backend: 'inspect --discipline "BACKEND & CLOUD" // FastAPI · SHA-256 Merkle gates · Cloud Run · ~1,680 min/mo saved',
+    backend: 'inspect --discipline "BACKEND & CLOUD" // FastAPI · SHA-256 hash-chained log · Cloud Run · ~1,680 min/mo saved',
     languages: 'inspect --discipline "LANGUAGES" // Python · AST parsing · Tarjan SCC · Pydantic strict schemas',
-    ai: 'inspect --discipline "AI / ML" // Gemini 2.5 Flash · multi-agent DAGs · 300D embeddings · 900+ O*NET codes',
+    ai: 'inspect --discipline "AI / ML" // Gemini 2.5 Flash · multi-agent DAGs · 384-dim embeddings',
   };
   // each discipline enters its own way: a focus pull, 3D doors, racks slotting in, lines typed out, neurons firing from the centre
   const REST = { y: 0, rotateY: 0, scale: 1, opacity: 1, filter: 'blur(0px)', clipPath: 'inset(0% 0% 0% 0%)' };
@@ -767,7 +767,7 @@ function preloader(build) {
   const count = $('#preCount'), status = $('#preStatus'), o = { v: 0 };
   let first = true; // the full title sequence plays once per session; reloads get the short cut
   try { first = !sessionStorage.seen; sessionStorage.seen = 1; } catch {}
-  const msgs = ['INITIALIZING SYSTEMS ARCHITECTURE...', 'COMPILING PARTICLE SHADERS...', 'LINKING MERKLE HASH CHAIN...', 'SYSTEMS ONLINE.'];
+  const msgs = ['INITIALIZING SYSTEMS ARCHITECTURE...', 'COMPILING PARTICLE SHADERS...', 'LINKING HASH CHAIN...', 'SYSTEMS ONLINE.'];
   const counted = new Promise(res => gsap.to(o, { v: 100, duration: first ? 2.2 : 1.2, ease: 'power3.inOut', onComplete: res, onUpdate() {
     count.textContent = Math.round(o.v);
     gsap.set('#preBar', { scaleX: o.v / 100 });
