@@ -308,10 +308,9 @@ html:is(.rm,:not(.js)) .philo-frame{clip-path:none} html:is(.rm,:not(.js)) .phil
 .skill h3{font:600 20px/1.15 var(--f-d);letter-spacing:-.02em}
 .skill-sub{font:500 10px var(--f-m);letter-spacing:.16em;color:var(--accent)}
 .skill p{font-size:14px;line-height:1.6;color:var(--tx2);flex:1}
-.meter-meta{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font:500 9px var(--f-m);letter-spacing:.12em;color:var(--tx3)}
-.meter-meta b{color:var(--tx);font-weight:600}
-.meter-track{height:3px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden}
-.meter-track i{display:block;height:100%;width:calc(var(--p)*100%);background:linear-gradient(90deg,var(--accent),var(--accent-2));transform-origin:left}
+.used{display:flex;padding-top:8px;justify-content:space-between;gap:12px;font:500 9px/1.5 var(--f-m);letter-spacing:.12em;color:var(--tx3)}
+.used span{white-space:nowrap}
+.used b{color:var(--tx);font-weight:600;text-align:right}
 
 /* 05 experience */
 .exp{position:relative;padding:var(--sec) var(--pad)}
