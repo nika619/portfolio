@@ -360,6 +360,8 @@ html:is(.rm,:not(.js)) .tl-line b{display:none}
 .field :is(input,textarea):is(:focus,:not(:placeholder-shown))~span{transform:translateY(-24px) scale(.84);color:var(--accent)}
 .field i{position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .field :is(input,textarea):focus~i{transform:scaleX(1)}
+/* browsers paint autofilled inputs white, which hid the text style and cut through the label */
+.field input:autofill{-webkit-text-fill-color:var(--tx);caret-color:var(--tx);transition:background-color 0s 99999s}
 .btn-send{width:100%;margin-top:30px;padding:18px}
 .btn-send .arr{width:15px;height:15px;stroke-width:1.6}
 .form-note{margin-top:12px;font:400 11px var(--f-m);color:var(--tx3);text-align:center}
