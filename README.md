@@ -14,7 +14,7 @@ Live: **[portfolio-mayankk1720.vercel.app](https://portfolio-mayankk1720.vercel.
 | 3D / WebGL | Three.js (70,000 particle morphing field, custom GLSL shaders, depth of field bokeh) |
 | Motion | GSAP 3.13 · ScrollTrigger · SplitText · ScrambleText |
 | Scroll | Lenis smooth inertia scroll |
-| Forms | FormSubmit (direct inbox routing with mailto fallback) |
+| Forms | Web3Forms (direct inbox routing with mailto fallback) |
 | Fonts | Roboto Flex · Space Grotesk · Inter · JetBrains Mono · Instrument Serif |
 | Deploy | GitHub Pages / Vercel (zero build step) |
 
