@@ -271,18 +271,21 @@ function closeDlg(d, then) {
 }
 
 const PROJECTS = {
-  parity: { chrome: 'parity-rosy.vercel.app', kick: '01 / 04 · WINNER · LOVHACK S2', title: 'Parity — Autonomous 5-Round AI Voice Debate Arena', img: 'images/parity.webp',
+  parity: { chrome: 'parity-rosy.vercel.app', kick: '01 / 05 · WINNER · LOVHACK S2', title: 'Parity — Autonomous 5-Round AI Voice Debate Arena', img: 'images/parity.webp',
     desc: 'Winner at LovHack Season 2. Autonomous 5-round AI voice debate arena with sub-second turnaround latency, conversational collision detection, and automated argument judging.',
     tags: ['Gemini Flash', 'Web Speech API', 'WebSocket', 'React', 'Winner LovHack S2'], links: [['Live Arena ↗', 'https://parity-rosy.vercel.app'], ['GitHub ↗', GH]] },
-  'career-pathfinder': { chrome: 'career-pathfinder.ai', kick: '02 / 04 · 6TH PLACE · AMPLIFIED S1 ROUND 2', title: 'Career PathFinder — Adaptive Learning-Path Engine', img: 'images/career.webp',
+  'career-pathfinder': { chrome: 'career-pathfinder.ai', kick: '02 / 05 · 6TH PLACE · AMPLIFIED S1 ROUND 2', title: 'Career PathFinder — Adaptive Learning-Path Engine', img: 'images/career.webp',
     desc: '6th place (Round 2) in HCLTech AMPlified Season 1. Learning-path engine built on a 53-skill prerequisite graph, a short adaptive quiz, and embedding similarity that matches 105 courses to skills. 84 automated tests.',
     tags: ['Python', 'Vector Cosine Similarity', 'Prerequisite Graph', 'FastAPI', '84 Tests Pass'], links: [['GitHub Repository ↗', GH + '/Career-pathfinder-nika619'], ['AMPlified Finals ↗', 'https://www.hackerearth.com/challenges/hackathon/amplified-season-1/']] },
-  'eco-ops': { chrome: 'eco-ops.cloudrun.app', kick: '03 / 04 · GITLAB AI HACKATHON · GCP RUN', title: 'ECO-OPS — Intelligent CI Compute Optimizer', img: 'images/ecoops.webp',
+  'eco-ops': { chrome: 'eco-ops.cloudrun.app', kick: '03 / 05 · GITLAB AI HACKATHON · GCP RUN', title: 'ECO-OPS — Intelligent CI Compute Optimizer', img: 'images/ecoops.webp',
     desc: "Built for GitLab AI Hackathon on Google Cloud Run. Reads recent commits and the CI file, then uses Gemini to suggest path rules and open a GitLab merge request.",
     tags: ['Google Cloud Run', 'GitLab API', 'Gemini', 'Flask', 'React 19', 'Docker'], links: [['GitHub Repository ↗', GH + '/ecoops']] },
-  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 04 · SIMULATED PAYMENTS · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Hash Chain', img: 'images/backstop.webp',
+  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 05 · SIMULATED PAYMENTS · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Hash Chain', img: 'images/backstop.webp',
     desc: 'AI payment-recovery engine that checks every action against 15 policy rules, including RBI e-mandate and TRAI contact-hour rules, and records it in a tamper-evident SHA-256 hash chain. Tested on simulated payments. 105 automated tests.',
     tags: ['FastAPI', 'React 19', 'SHA-256 Hash Chain', '105 Tests Pass'], links: [['GitHub Repository ↗', GH + '/BackStop-']] },
+  doorbound: { chrome: 'nika619.github.io/Doorbound', kick: '05 / 05 · AMAZON HACKATHON · ALEXA+ TRACK', title: 'Doorbound — Morning Planner for Alexa+', img: 'images/doorbound.webp',
+    desc: "Tracks a household's morning routine, gives each person's chance of leaving on time, and finds the lowest-cost change of plan when someone runs late. On 40,000 simulated mornings its 80 to 90% predictions came true about 85% of the time. Tested in a simulator, not on Alexa hardware. 100 automated tests.",
+    tags: ['TypeScript', 'Node.js', 'MCP Server', 'Probability Model', '100 Tests Pass'], links: [['Live Demo ↗', 'https://nika619.github.io/Doorbound/'], ['GitHub Repository ↗', GH + '/Doorbound']] },
 };
 const LEGAL = {
   privacy: ['Privacy Policy', `<h4>1. Data &amp; Telemetry Notice</h4><p>This personal portfolio of Mayank Tiwari collects zero tracking cookies, third-party analytics pixels, or personal identifiers. Any user interactions (such as theme switching) are persisted strictly within your browser's local sandbox storage (localStorage).</p><h4>2. Direct Contact Inquiries</h4><p>When you submit an inquiry through the message form, your name, email address, message and IP address are sent through Web3Forms (web3forms.com), a third-party form-to-email relay, only so they reach Mayank's inbox. This site itself stores nothing.</p>`],

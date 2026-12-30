@@ -26,6 +26,7 @@ Live: **[portfolio-mayankk1720.vercel.app](https://portfolio-mayankk1720.vercel.
 | 02 | **Career PathFinder** — Adaptive Learning-Path Engine | 🏅 HCLTech AMPlified S1 — 6th place (Round 2) |
 | 03 | **ECO-OPS** — Intelligent CI Compute Optimizer | GitLab AI Hackathon · GCP Cloud Run |
 | 04 | **BackStop** — Deterministic Policy Gate & Hash Chain | 105 tests · RBI and TRAI rules built in |
+| 05 | **Doorbound** — Morning Planner for Alexa+ | 100 tests · Amazon Developer Hackathon, Alexa+ track |
 
 ## Local Preview
 
