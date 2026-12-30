@@ -274,19 +274,19 @@ const PROJECTS = {
   parity: { chrome: 'parity-rosy.vercel.app', kick: '01 / 04 · WINNER · LOVHACK S2', title: 'Parity — Autonomous 5-Round AI Voice Debate Arena', img: 'images/parity.webp',
     desc: 'Winner at LovHack Season 2. Autonomous 5-round AI voice debate arena with sub-second turnaround latency, conversational collision detection, and automated argument judging.',
     tags: ['Gemini Flash', 'Web Speech API', 'WebSocket', 'React', 'Winner LovHack S2'], links: [['Live Arena ↗', 'https://parity-rosy.vercel.app'], ['GitHub ↗', GH]] },
-  'career-pathfinder': { chrome: 'career-pathfinder.ai', kick: '02 / 04 · TOP 25 · AMPLIFIED S1 ROUND 2', title: 'Career PathFinder — Autonomous Multi-Agent Guidance Engine', img: 'images/career.webp',
-    desc: 'Top 25 team (Round 2) in HCLTech AMPlified Season 1. Learning-path engine built on a 53-skill prerequisite graph, a short adaptive quiz, and embedding similarity that matches 105 courses to skills. 54/54 tests pass.',
-    tags: ['Python', 'Vector Cosine Similarity', 'Multi-Agent DAG', 'FastAPI', '54/54 Tests Pass'], links: [['GitHub Repository ↗', GH + '/Career-pathfinder-nika619'], ['AMPlified Finals ↗', 'https://www.hackerearth.com/challenges/hackathon/amplified-season-1/']] },
+  'career-pathfinder': { chrome: 'career-pathfinder.ai', kick: '02 / 04 · 6TH PLACE · AMPLIFIED S1 ROUND 2', title: 'Career PathFinder — Adaptive Learning-Path Engine', img: 'images/career.webp',
+    desc: '6th place (Round 2) in HCLTech AMPlified Season 1. Learning-path engine built on a 53-skill prerequisite graph, a short adaptive quiz, and embedding similarity that matches 105 courses to skills. 84 automated tests.',
+    tags: ['Python', 'Vector Cosine Similarity', 'Prerequisite Graph', 'FastAPI', '84 Tests Pass'], links: [['GitHub Repository ↗', GH + '/Career-pathfinder-nika619'], ['AMPlified Finals ↗', 'https://www.hackerearth.com/challenges/hackathon/amplified-season-1/']] },
   'eco-ops': { chrome: 'eco-ops.cloudrun.app', kick: '03 / 04 · GITLAB AI HACKATHON · GCP RUN', title: 'ECO-OPS — Intelligent CI Compute Optimizer', img: 'images/ecoops.webp',
-    desc: "Built for GitLab AI Hackathon on Google Cloud Run. AST dependency subtree analysis & Tarjan's Strongly Connected Components DAG cycle pruning, eliminating ~1,680 minutes/month of wasteful runner compute.",
-    tags: ['Google Cloud Run', 'GitLab CI API', 'Python AST', 'Tarjan SCC', 'FastAPI', 'Docker'], links: [['GitHub Repository ↗', GH + '/ecoops']] },
-  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 04 · PRODUCTION VERIFIED · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Hash Chain', img: 'images/backstop.webp',
-    desc: 'AI payment-recovery engine that checks every action against 15 policy rules, including RBI e-mandate and TRAI contact-hour rules, and records it in a tamper-evident SHA-256 hash chain. Tested on simulated payments. 82/82 passing test suites.',
-    tags: ['FastAPI', 'React 19', 'SHA-256 Hash Chain', '82/82 Tests Pass'], links: [['GitHub Repository ↗', GH + '/BackStop-']] },
+    desc: "Built for GitLab AI Hackathon on Google Cloud Run. Reads recent commits and the CI file, then uses Gemini to suggest path rules and open a GitLab merge request.",
+    tags: ['Google Cloud Run', 'GitLab API', 'Gemini', 'Flask', 'React 19', 'Docker'], links: [['GitHub Repository ↗', GH + '/ecoops']] },
+  backstop: { chrome: 'backstop-policy.dev', kick: '04 / 04 · SIMULATED PAYMENTS · POLICY GATE', title: 'BackStop — Deterministic Policy Gate & Hash Chain', img: 'images/backstop.webp',
+    desc: 'AI payment-recovery engine that checks every action against 15 policy rules, including RBI e-mandate and TRAI contact-hour rules, and records it in a tamper-evident SHA-256 hash chain. Tested on simulated payments. 105 automated tests.',
+    tags: ['FastAPI', 'React 19', 'SHA-256 Hash Chain', '105 Tests Pass'], links: [['GitHub Repository ↗', GH + '/BackStop-']] },
 };
 const LEGAL = {
   privacy: ['Privacy Policy', `<h4>1. Data &amp; Telemetry Notice</h4><p>This personal portfolio of Mayank Tiwari collects zero tracking cookies, third-party analytics pixels, or personal identifiers. Any user interactions (such as theme switching) are persisted strictly within your browser's local sandbox storage (localStorage).</p><h4>2. Direct Contact Inquiries</h4><p>When you submit an inquiry through the message form, your name, email address, message and IP address are sent through Web3Forms (web3forms.com), a third-party form-to-email relay, only so they reach Mayank's inbox. This site itself stores nothing.</p>`],
-  terms: ['Terms of Service', `<h4>1. Intellectual Property &amp; Open Source</h4><p>The system architectures, whitepapers, and software implementations showcased across this portfolio represent original engineering works by Mayank Tiwari, protected under relevant open-source licenses (MIT/Apache 2.0 where indicated on individual GitHub repositories).</p><h4>2. Accuracy of Architectural Claims</h4><p>All benchmarks, test coverage metrics (e.g. BackStop 82/82 suites, Career PathFinder 54/54 suites, and the AMPlified Season 1 Top 25 placement) are grounded in production repositories and verified hackathon submissions.</p><h4>3. Non-Commercial Portfolio Showcase</h4><p>This site serves as a live technological demonstration and engineering portfolio for AI engineering and cloud architecture opportunities.</p>`],
+  terms: ['Terms of Service', `<h4>1. Intellectual Property &amp; Open Source</h4><p>The system architectures, whitepapers, and software implementations showcased across this portfolio represent original engineering works by Mayank Tiwari, protected under relevant open-source licenses (MIT/Apache 2.0 where indicated on individual GitHub repositories).</p><h4>2. Accuracy of Architectural Claims</h4><p>All benchmarks, test coverage metrics (e.g. BackStop's 105 tests, Career PathFinder's 84 tests, and 6th place in AMPlified Season 1, Round 2) come from the public repositories and the official leaderboard.</p><h4>3. Non-Commercial Portfolio Showcase</h4><p>This site serves as a live technological demonstration and engineering portfolio for AI engineering and cloud architecture opportunities.</p>`],
 };
 const THEMES = { ember: '#fc5b2e', violet: '#8b5cf6', gold: '#e5b045', emerald: '#19c98a' };
 
@@ -465,10 +465,10 @@ function skills(gl) {
   const grid = $('#skillsGrid'), cards = $$('.skill', grid), btns = $$('#filters button'), ink = $('.filters-ink'), term = $('#termText'), ghost = $('#skillsGhost');
   const titles = new Map(cards.map(c => [c, $('h3', c).textContent]));
   const LINES = {
-    all: 'inspect --discipline "ALL" // 82/82 suites passing · SHA-256 hash chain · vector cosine · GCP Cloud Run',
+    all: 'inspect --discipline "ALL" // 105 BackStop tests · SHA-256 hash chain · vector cosine · GCP Cloud Run',
     frontend: 'inspect --discipline "FRONTEND & 3D" // React 19 · Vite 8 · Three.js TSL shaders · Web Speech · 60/120fps',
-    backend: 'inspect --discipline "BACKEND & CLOUD" // FastAPI · SHA-256 hash-chained log · Cloud Run · ~1,680 min/mo saved',
-    languages: 'inspect --discipline "LANGUAGES" // Python · AST parsing · Tarjan SCC · Pydantic strict schemas',
+    backend: 'inspect --discipline "BACKEND & CLOUD" // FastAPI · SHA-256 hash-chained log · Cloud Run · Docker',
+    languages: 'inspect --discipline "LANGUAGES" // Python · FastAPI · Flask · Pydantic · pytest',
     ai: 'inspect --discipline "AI / ML" // Gemini 2.5 Flash · multi-agent DAGs · 384-dim embeddings',
   };
   // each discipline enters its own way: a focus pull, 3D doors, racks slotting in, lines typed out, neurons firing from the centre
@@ -507,8 +507,6 @@ function skills(gl) {
       gsap.from(grid, { height: h, duration: .9, ease: 'expo.inOut', clearProps: 'height', overwrite: true, onComplete: () => ScrollTrigger.refresh() });
       gsap.fromTo(vis, { transformPerspective: 1100, transformOrigin: fx.origin || '50% 50%', ...fx.from },
         { ...Object.fromEntries(Object.keys(fx.from).map(k => [k, REST[k]])), duration: fx.duration || 1, ease: fx.ease, stagger: fx.stagger, clearProps: 'all' });
-      gsap.fromTo($$('.meter-track i', grid), { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: 'expo.out', delay: .45, stagger: .05, overwrite: true });
-      countUp(vis.map(c => $('[data-count]', c)), { duration: 1.4, delay: .45, stagger: .05, overwrite: true });
       if (fx.scramble) vis.forEach((c, n) => gsap.to($('h3', c), { duration: 1, delay: .2 + n * .1, scrambleText: { text: titles.get(c), chars: fx.scramble, speed: .6 }, overwrite: true }));
     } });
   }));
@@ -697,7 +695,7 @@ function reveals() {
     } else SplitText.create(el, { type: 'lines', mask: 'lines', autoSplit: true, onSplit: s => gsap.from(s.lines, { yPercent: 105, duration: 1.2, ease: 'expo.out', stagger: .09, scrollTrigger: { trigger: el, start: 'top 92%' } }) });
   });
   $$('[data-reveal]').forEach(el => focusIn(el, { y: 44 }, { scrollTrigger: { trigger: el, start: 'top 92%' } }));
-  $$('[data-count]').filter(el => !el.closest('.skill')).forEach(el => countUp(el, { scrollTrigger: { trigger: el, start: 'top 94%' } }));
+  $$('[data-count]').forEach(el => countUp(el, { scrollTrigger: { trigger: el, start: 'top 94%' } }));
 }
 
 function work() {
@@ -716,9 +714,6 @@ function work() {
 function skillsMotion() {
   const grid = $('#skillsGrid');
   focusIn('.skill', { y: 80 }, { stagger: { each: .07, grid: 'auto', from: 'start' }, scrollTrigger: { trigger: grid, start: 'top 84%' } });
-  // bars and their percentages share one trigger so a full bar never sits next to 0%
-  gsap.from('.meter-track i', { scaleX: 0, duration: 1.6, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: grid, start: 'top 70%' } });
-  countUp($$('.skill [data-count]'), { stagger: .08, scrollTrigger: { trigger: grid, start: 'top 70%' } });
 }
 
 function experience() {
