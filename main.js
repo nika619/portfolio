@@ -387,21 +387,20 @@ function ui(gl) {
     if (f._honey || form.classList.contains('is-busy')) return;
     form.classList.add('is-busy');
     label.textContent = 'Sending…';
-    let note = '';
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + EMAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      const r = await fetch('https://formsubmit.co/ajax/' + EMAIL, { method: 'POST', signal: AbortSignal.timeout(20000), headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ name: f.name, email: f.email, message: f.message, _subject: 'Portfolio enquiry from ' + f.name, _template: 'table' }) });
       const j = await r.json();
-      note = j.message || '';
-      if (!r.ok || String(j.success) !== 'true') throw new Error(note);
+      if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
       form.reset();
       label.textContent = 'Message Sent ✓';
       toast('Delivered to Mayank’s inbox. Thank you.');
       if (!RM) { gl.burst(1); gsap.fromTo('.btn-send .arr', { x: 0, y: 0, opacity: 1 }, { x: 180, y: -70, opacity: 0, duration: .9, ease: 'power3.in', clearProps: 'all' }); }
       setTimeout(() => (label.textContent = 'Send Message'), 3200);
-    } catch {
+    } catch (err) {
+      console.warn('Contact form:', err.message);
       label.textContent = 'Send Message';
-      toast(/activat/i.test(note) ? 'Form not activated yet: check the inbox for FormSubmit’s email.' : 'Mail relay unreachable. Opening your mail app instead.');
+      toast('Could not send. Opening your mail app instead.');
       location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Portfolio enquiry from ' + f.name)}&body=${encodeURIComponent(`${f.message}\n\n— ${f.name} (${f.email})`)}`;
     } finally { form.classList.remove('is-busy'); }
   });
